@@ -20,5 +20,10 @@
     "nuxt-umami": "^2.6.4",
     "papaparse": "^5.4.1",
     "sql.js": "^1.11.0"
+  },
+  "pnpm": {
+    "overrides": {
+      "tar": "^8.1.6"
+    }
   }
 }
