@@ -1,4 +1,4 @@
-# Nuxt UI Minimal Starter
+# CSV to SQLite
 
 [![Netlify Status](https://api.netlify.com/api/v1/badges/648b8eaa-b44f-4ef2-afd9-c426ac60159d/deploy-status)](https://app.netlify.com/sites/csv-to-sqlite/deploys)
 
@@ -6,6 +6,8 @@
 Look at [Nuxt docs](https://nuxt.com/docs/getting-started/introduction) and [Nuxt UI docs](https://ui.nuxt.com) to learn more.
 
 ## Setup
+
+Requires Node 26 (see `.nvmrc`) and pnpm 12 (`npm i -g pnpm@12`; the exact version is pinned in `packageManager`).
 
 Make sure to install the dependencies:
 
